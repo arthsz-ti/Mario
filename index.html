@@ -3,20 +3,29 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
-    <title>Super Mario</title>
+    <title>Super Mario Jump</title>
 </head>
 
 <body>
 
-    <div class="game-board">
-        <img src="imagens/clouds (1).png" class="clouds" alt="nuvens do mario">
-        <img src="imagens/mario.gif" class="mario" alt="um script de mario">
-        <img src="imagens/pipe.png" class="pipe" alt="tubo do mario" />
-    </div>
+    <main class="game-board" id="game">
+        <div class="hud">
+            <span>Pontos: <strong id="score">0</strong></span>
+            <span>Recorde: <strong id="best">0</strong></span>
+        </div>
+
+        <img src="imagens/clouds (1).png" class="clouds" alt="">
+        <img src="imagens/mario.gif" class="mario" alt="Mario">
+        <img src="imagens/pipe.png" class="pipe" alt="Cano">
+
+        <div class="overlay" id="overlay">
+            <h1 id="overlay-title">Super Mario Jump</h1>
+            <p id="overlay-text">Aperte <kbd>Espaço</kbd> / <kbd>↑</kbd> ou toque na tela para começar</p>
+        </div>
+    </main>
 
 </body>
 
